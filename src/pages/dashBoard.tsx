@@ -60,7 +60,7 @@ const Dashboard = ({ forecast }: Props) => {
 
 
   return (
-    <section className="mt-20">
+    <section className="mt-20 absolute right-68">
       <div className="bg-[#1d1d1d] rounded-xl w-[297px] h-[226px] p-6">
         <Title title="Chance to rain" className="font-medium text-(--white)" />
         <ResponsiveContainer width="100%" height={180}>

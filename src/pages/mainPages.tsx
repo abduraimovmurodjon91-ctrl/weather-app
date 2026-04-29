@@ -108,8 +108,12 @@ const MainPages = () => {
         </div>
       </div>
       <div className="flex justify-between ">
-        <MainWeather className="flex-1" weather={data} forecast={forecast} />
-        <Dashboard className="w-[350px] shrink-0" weather={data} forecast={forecast} />
+        <div className="flex-1">
+          <MainWeather weather={data} forecast={forecast} />
+        </div>
+        <div className="w-[350px] shrink-0">
+          <Dashboard forecast={forecast} />
+        </div>
       </div>
     </div>
   );
