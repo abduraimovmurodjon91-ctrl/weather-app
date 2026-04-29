@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+.container {
+  max-width: 1440px;
+  margin-inline: auto;
+  width: 100%;
+  padding: 20px 24px;
+}
+
+:root {
+  --black: #1e1e1e;
+  --white: #fefefe;
+  --form: #ededed;
+  --card: #1b1b1d;
+  --main-card: #bbd7ec;
+  --light-white: #ffffff;
+  --gray: #818085;
+}
+
+
+
+html {
+  font-family: "Montserrat", sans-serif;
+  background-color: rgb(54, 52, 52);
+}
