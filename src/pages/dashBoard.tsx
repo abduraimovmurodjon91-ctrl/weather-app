@@ -60,10 +60,10 @@ const Dashboard = ({ forecast }: Props) => {
 
 
   return (
-    <section className="mt-20 absolute right-68">
-      <div className="bg-[#1d1d1d] rounded-xl w-[297px] h-[226px] p-6">
+    <section className="mt-15 absolute right-68">
+      <div className="bg-[#1d1d1d] rounded-xl w-[297px] h-[250px] p-6">
         <Title title="Chance to rain" className="font-medium text-(--white)" />
-        <ResponsiveContainer width="100%" height={180}>
+        <ResponsiveContainer style={{ marginTop: "10px" }} width="100%" height={180}>
           <AreaChart data={rainData}>
             <defs>
               <linearGradient id="rainGrad" x1="0" y1="0" x2="0" y2="1">
